@@ -11,7 +11,7 @@ Below is the source code of my program:
 https://github.com/nancyynx88/lab5/blob/master/IPApplab4.scala
 
 Analysis of the result: Each category has 30-33 pictures for training purposes. And 33 for testing. Since the training numbers are too little and so close to the testing image. The accuracy is not very high, it's only 0.196. The confusion matrix and the accuracy are shown in the below picture: 
-https://github.com/nancyynx88/lab5/blob/master/lab5d.JPG
+![](https://github.com/nancyynx88/lab5/blob/master/lab5d.JPG)
 
 The purpose of this program is to understand how the training and testing for the image data set. And how does the number of the images (both training image and testing image) can affect the result accuracy.
 
